@@ -6,13 +6,13 @@
   font-size: $font-small;
 }
 
-// همه‌ی کادرهای ورودی
+// همه‌ی کادرهای ورودی (نوشته، انتخاب، پیام)
 .input {
   width: 100%;
   height: 48px;
   padding: 0 $space-2;
   background: $color-tile;                 // خاکستری گرم
-  border: 1px solid transparent;           // حاشیه‌ی نامرئی
+  border: 1px solid transparent;           // حاشیه‌ی نامرئی، تا با کلیک اندازه نپره
   border-radius: 12px;
   color: $color-text;
   transition: background 0.3s, border-color 0.3s;
@@ -29,7 +29,7 @@
   border-color: $color-accent;
 }
 
-// کادر پیام (فقط صفحه‌ی تماس با ما)
+// کادر پیام
 .area {
   height: 140px;
   padding: 12px $space-2;
@@ -49,7 +49,7 @@
 .check input {
   width: 18px;
   height: 18px;
-  accent-color: $color-accent;             // رنگ تیک سبز
+  accent-color: $color-accent;
 }
 
 .check a {

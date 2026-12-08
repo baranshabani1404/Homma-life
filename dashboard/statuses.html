@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> وضعیت خرید | هما</title>
+
+    <!-- فونت وزیرمتن -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- استایل داشبورد -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="shell">
+
+        <!-- چک‌باکس نامرئی: وضعیت باز یا بسته بودن منو -->
+        <input class="sidebar-input" type="checkbox" id="sidebar-toggle">
+
+        <!-- منوی کناری -->
+        <aside class="sidebar">
+            <a class="logo" href="index.html">
+                <img src="../images/logo-1.png" alt="هما لایف">
+            </a>
+
+            <nav class="nav">
+
+                <div class="group">
+                    <p class="group-title">منوی اصلی</p>
+                    <a class="link current" href="index.html">نمای کلی</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">محصولات</p>
+                    <a class="link" href="product-form.html">بارگذاری محصول</a>
+                    <a class="link" href="categories.html">دسته‌بندی محصولات</a>
+                    <a class="link" href="products.html">لیست محصولات</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">سفارش‌ها</p>
+                    <a class="link" href="statuses.html">وضعیت خرید</a>
+                    <a class="link" href="orders.html">لیست سفارش‌ها <span class="count">۱۸</span></a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">کاربران</p>
+                    <a class="link" href="groups.html">دسته‌بندی کاربران</a>
+                    <a class="link" href="customers.html">مشتریان</a>
+                </div>
+
+            </nav>
+        </aside>
+
+        <!-- پرده‌ی تیره: با کلیک روش، منو بسته می‌شه -->
+        <label class="overlay" for="sidebar-toggle"></label>
+
+        <!-- صفحه -->
+        <div class="page">
+
+            <!-- نوار بالا -->
+            <header class="topbar">
+                <label class="menu-button" for="sidebar-toggle" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <input class="input search" type="search" placeholder="جستجو در محصولات، سفارش‌ها و مشتریان"
+                    aria-label="جستجو">
+
+                <div class="actions">
+                    <a class="site-link" href="../index.html">مشاهده سایت</a>
+                    <a class="notice" href="#">اعلان‌ها <span class="count">۳</span></a>
+                    <div class="user"><span class="avatar">م</span></div>
+                </div>
+            </header>
+
+            <!-- محتوا -->
+            <main class="content">
+
+                <!-- عنوان صفحه -->
+                <div class="head">
+                    <div>
+                        <h1 class="title"> وضعیت خرید</h1>
+                        <p class="date">سفارش بر اساس مرحله ای که توش هستین</p>
+                    </div>
+
+                    <a href="orders.html" class="button">همه ی سفارش ها</a>
+                </div>
+
+                <!-- تابلو  : هر وضعیت یه ستون -->
+                <div class="borad">
+
+                    <div class="column">
+                        <div class="top">
+                            <div class="status wait">جدید</div>
+                            <span class="count">3</span>
+                        </div>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10248</p>
+                            <p class="sub">علی رضایی</p>
+                            <p class="amount">32,500,000</p>
+                            <p class="sub">امروز 10:20</p>
+                        </a>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10248</p>
+                            <p class="sub">علی رضایی</p>
+                            <p class="amount">32,500,000</p>
+                            <p class="sub">امروز 10:20</p>
+                        </a>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10248</p>
+                            <p class="sub">علی رضایی</p>
+                            <p class="amount">32,500,000</p>
+                            <p class="sub">امروز 10:20</p>
+                        </a>
+                    </div>
+
+
+
+                    <div class="column">
+                        <div class="top">
+                            <div class="status wait">در حال آماده سازی </div>
+                            <span class="count">2</span>
+                        </div>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10247</p>
+                            <p class="sub">مریم احمدی</p>
+                            <p class="amount">9,800,000</p>
+                            <p class="sub">امروز 9:15:</p>
+                        </a>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10247</p>
+                            <p class="sub"> لیلا حیدری</p>
+                            <p class="amount">9,800,000</p>
+                            <p class="sub">دیروز 9:15:</p>
+                        </a>
+                    </div>
+
+
+                    <div class="column">
+                        <div class="top">
+                            <div class="status wait">تحویل شده</div>
+                            <span class="count">2</span>
+                        </div>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10247</p>
+                            <p class="sub">سارا موسوی</p>
+                            <p class="amount">9,800,000</p>
+                            <p class="sub">دیروز </p>
+                        </a>
+                        <a href="order.html" class="ticket">
+                            <p class="no">10247</p>
+                            <p class="sub"> زهرا کاظمی</p>
+                            <p class="amount">9,800,000</p>
+                            <p class="sub">دیروز 9:15:</p>
+                        </a>
+                    </div>
+
+                    <!-- تنظیم وضعیت ها -->
+                    
+
+            </main>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

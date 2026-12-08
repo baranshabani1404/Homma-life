@@ -1,0 +1,117 @@
+@use "../base/variables" as *;
+
+// جدول: اگه از قاب عریض‌تر شد، افقی اسکرول بشه
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 520px;                        // جدول زیر این عرض له نشه
+  border-collapse: collapse;               // حاشیه‌ی خونه‌ها یکی بشن
+}
+
+// سرستون‌ها
+th {
+  padding: 0 0 12px;
+  font-size: 13px;
+  font-weight: normal;
+  color: $color-muted;
+  text-align: right;
+}
+
+// هر خونه: خط بالا
+td {
+  padding: 14px 0;
+  border-top: 1px solid $color-line;
+  font-size: $font-small;
+}
+
+// برچسب وضعیت
+.status {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.done {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.process {
+  background: $color-tile;
+  color: $color-text;
+}
+
+.wait {
+  background: $color-warning-bg;
+  color: $color-warning;
+}
+
+.cancel {
+  background: $color-danger-bg;
+  color: $color-danger;
+}
+
+// لینک «مشاهده»
+.view {
+  color: $color-accent;
+}
+// جدول عریض‌تر (مثلاً محصولات که ستون زیاد داره)
+table.wide {
+  min-width: 720px;
+}
+
+// لینک‌های هر ردیف: ویرایش و حذف
+.tools {
+  display: flex;
+  gap: $space-2;
+}
+
+.edit {
+  color: $color-accent;
+}
+
+.remove {
+  color: $color-muted;
+  transition: color 0.3s;
+}
+
+// با رفتن موس روی «حذف»: قرمز می‌شه
+.remove:hover {
+  color: $color-danger;
+}
+
+// ---------- صفحه‌بندی ----------
+
+.pager {
+  display: flex;
+  justify-content: center;
+  gap: $space-1;
+  margin-top: $space-3;
+}
+
+.pager .link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: $color-tile;
+  border-radius: 50%;
+  font-size: $font-small;
+  transition: background 0.3s, color 0.3s;
+}
+
+.pager .link:hover {
+  background: $color-accent;
+  color: #ffffff;
+}
+
+// صفحه‌ی فعلی
+.pager .current {
+  background: $color-text;
+  color: #ffffff;
+}

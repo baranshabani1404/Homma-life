@@ -1,0 +1,25 @@
+@use "../base/variables" as *;
+
+// خونه‌ی دسته توی جدول: عکس گرد و اسم
+.cat {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+// عکس دسته گرده (از عکس مربعی محصولات فرق داره)
+.cat .thumb {
+  border-radius: 50%;
+}
+
+.cat .name {
+  font-size: $font-small;
+  font-weight: 500;
+}
+
+// نشانی لاتین زیر اسم
+.cat .sub {
+  font-size: 12px;
+  color: $color-muted;
+}

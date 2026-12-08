@@ -1,0 +1,64 @@
+@use "../base/variables" as *;
+
+// فاصله‌ی کارت فیلتر تا جدول
+.search-panel {
+  margin-bottom: $space-2;
+}
+
+// جستجو و فیلترها: چهار ستون
+.bar {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;  // جستجو پهن‌تر، دکمه به اندازه‌ی خودش
+  gap: $space-2;
+  align-items: center;
+}
+
+.bar .button {
+  padding: 0 $space-4;
+  font-size: $font-small;
+}
+
+// خونه‌ی محصول: عکس کوچیک و اسم
+.product {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.product .name {
+  font-size: $font-small;
+  font-weight: 500;
+}
+
+.product .sub {
+  font-size: 12px;
+  color: $color-muted;
+}
+
+// موجودی
+.stock {
+  font-size: $font-small;
+}
+
+// موجودی کم: قرمز و پررنگ
+.stock.low {
+  color: $color-danger;
+  font-weight: bold;
+}
+
+// ---------- ریسپانسیو ----------
+
+// تبلت: فیلترها دو ستون
+@media (max-width: $bp-tablet) {
+  .bar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+// کوچک: فیلترها زیر هم
+@media (max-width: $bp-small) {
+  .bar {
+    grid-template-columns: 1fr;
+  }
+}

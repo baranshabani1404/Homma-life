@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دسته بندی محصولات | هما</title>
+
+    <!-- فونت وزیرمتن -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- استایل داشبورد -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="shell">
+
+        <!-- چک‌باکس نامرئی: وضعیت باز یا بسته بودن منو -->
+        <input class="sidebar-input" type="checkbox" id="sidebar-toggle">
+
+        <!-- منوی کناری -->
+        <aside class="sidebar">
+            <a class="logo" href="index.html">
+                <img src="../images/logo-1.png" alt="هما لایف">
+            </a>
+
+            <nav class="nav">
+
+                <div class="group">
+                    <p class="group-title">منوی اصلی</p>
+                    <a class="link current" href="index.html">نمای کلی</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">محصولات</p>
+                    <a class="link" href="product-form.html">بارگذاری محصول</a>
+                    <a class="link" href="categories.html">دسته‌بندی محصولات</a>
+                    <a class="link" href="products.html">لیست محصولات</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">سفارش‌ها</p>
+                    <a class="link" href="statuses.html">وضعیت خرید</a>
+                    <a class="link" href="orders.html">لیست سفارش‌ها <span class="count">۱۸</span></a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">کاربران</p>
+                    <a class="link" href="groups.html">دسته‌بندی کاربران</a>
+                    <a class="link" href="customers.html">مشتریان</a>
+                </div>
+
+            </nav>
+        </aside>
+
+        <!-- پرده‌ی تیره: با کلیک روش، منو بسته می‌شه -->
+        <label class="overlay" for="sidebar-toggle"></label>
+
+        <!-- صفحه -->
+        <div class="page">
+
+            <!-- نوار بالا -->
+            <header class="topbar">
+                <label class="menu-button" for="sidebar-toggle" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <input class="input search" type="search" placeholder="جستجو در محصولات، سفارش‌ها و مشتریان"
+                    aria-label="جستجو">
+
+                <div class="actions">
+                    <a class="site-link" href="../index.html">مشاهده سایت</a>
+                    <a class="notice" href="#">اعلان‌ها <span class="count">۳</span></a>
+                    <div class="user"><span class="avatar">م</span></div>
+                </div>
+            </header>
+
+            <!-- محتوا -->
+            <main class="content">
+
+              <!-- عنوان صفحه -->
+              <div class="head">
+                <div>
+                  <h1 class="title">دسته‌بندی محصولات</h1>
+                  <p class="date">۶ دسته توی سایت تعریف شده</p>
+                </div>
+              </div>
+      
+              <!-- دو ستون: راست جدول دسته‌ها، چپ فرم افزودن -->
+              <div class="layout">
+      
+                <div class="panel">
+                  <div class="table-wrap">
+                    <table>
+                      <tr>
+                        <th>دسته</th>
+                        <th>محصولات</th>
+                        <th>ترتیب</th>
+                        <th>وضعیت</th>
+                        <th></th>
+                      </tr>
+      
+                      <tr>
+                        <td>
+                          <div class="cat">
+                            <div class="thumb"><img src="../images/categories/fridge.png" alt="یخچال و فریزر"></div>
+                            <div>
+                              <p class="name">یخچال و فریزر</p>
+                              <p class="sub">fridge</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td>۱۲ محصول</td>
+                        <td>۱</td>
+                        <td><span class="status done">فعال</span></td>
+                        <td>
+                          <div class="tools">
+                            <a class="edit" href="#">ویرایش</a>
+                            <a class="remove" href="#">حذف</a>
+                          </div>
+                        </td>
+                      </tr>
+      
+                      <tr>
+                        <td>
+                          <div class="cat">
+                            <div class="thumb"><img src="../images/categories/washer.png" alt="ماشین لباسشویی"></div>
+                            <div>
+                              <p class="name">ماشین لباسشویی</p>
+                              <p class="sub">washer</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td>۹ محصول</td>
+                        <td>۲</td>
+                        <td><span class="status done">فعال</span></td>
+                        <td>
+                          <div class="tools">
+                            <a class="edit" href="#">ویرایش</a>
+                            <a class="remove" href="#">حذف</a>
+                          </div>
+                        </td>
+                      </tr>
+      
+                      <tr>
+                        <td>
+                          <div class="cat">
+                            <div class="thumb"><img src="../images/categories/small.png" alt="لوازم برقی کوچک"></div>
+                            <div>
+                              <p class="name">لوازم برقی کوچک</p>
+                              <p class="sub">small</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td>۳۰ محصول</td>
+                        <td>۶</td>
+                        <td><span class="status process">مخفی</span></td>
+                        <td>
+                          <div class="tools">
+                            <a class="edit" href="#">ویرایش</a>
+                            <a class="remove" href="#">حذف</a>
+                          </div>
+                        </td>
+                      </tr>
+      
+                    </table>
+                  </div>
+                </div>
+      
+                <!-- فرم افزودن دسته‌ی جدید -->
+                <div class="panel">
+                  <h2 class="title">افزودن دسته‌ی جدید</h2>
+                  <form action="#">
+      
+                    <div class="field">
+                      <label class="label" for="cat-name">نام دسته</label>
+                      <input class="input" id="cat-name" type="text" placeholder="مثلاً سرخ‌کن">
+                    </div>
+      
+                    <div class="field">
+                      <label class="label" for="cat-slug">نشانی (به لاتین)</label>
+                      <input class="input" id="cat-slug" type="text" placeholder="fryer">
+                    </div>
+      
+                    <div class="field">
+                      <label class="label" for="cat-parent">دسته‌ی والد</label>
+                      <select class="input" id="cat-parent">
+                        <option>بدون والد</option>
+                        <option>لوازم برقی کوچک</option>
+                        <option>ظروف آشپزی</option>
+                      </select>
+                    </div>
+      
+                    <div class="field">
+                      <input class="file" type="file" id="cat-image">
+                      <label class="upload" for="cat-image">
+                        <span>عکس دسته رو انتخاب کن</span>
+                        <span class="hint">png با پس‌زمینه شفاف</span>
+                      </label>
+                    </div>
+      
+                    <label class="toggle">
+                      <input type="checkbox" checked>
+                      <span class="slider"></span>
+                      <span>نمایش در سایت</span>
+                    </label>
+      
+                    <button class="button full" type="submit">ذخیره دسته</button>
+                  </form>
+                </div>
+      
+              </div>
+      
+            </main>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

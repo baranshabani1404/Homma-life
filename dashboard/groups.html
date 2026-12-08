@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دسته بندی کاربران | هما</title>
+
+    <!-- فونت وزیرمتن -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- استایل داشبورد -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="shell">
+
+        <!-- چک‌باکس نامرئی: وضعیت باز یا بسته بودن منو -->
+        <input class="sidebar-input" type="checkbox" id="sidebar-toggle">
+
+        <!-- منوی کناری -->
+        <aside class="sidebar">
+            <a class="logo" href="index.html">
+                <img src="../images/logo-1.png" alt="هما لایف">
+            </a>
+
+            <nav class="nav">
+
+                <div class="group">
+                    <p class="group-title">منوی اصلی</p>
+                    <a class="link current" href="index.html">نمای کلی</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">محصولات</p>
+                    <a class="link" href="product-form.html">بارگذاری محصول</a>
+                    <a class="link" href="categories.html">دسته‌بندی محصولات</a>
+                    <a class="link" href="products.html">لیست محصولات</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">سفارش‌ها</p>
+                    <a class="link" href="statuses.html">وضعیت خرید</a>
+                    <a class="link" href="orders.html">لیست سفارش‌ها <span class="count">۱۸</span></a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">کاربران</p>
+                    <a class="link" href="groups.html">دسته‌بندی کاربران</a>
+                    <a class="link" href="customers.html">مشتریان</a>
+                </div>
+
+            </nav>
+        </aside>
+
+        <!-- پرده‌ی تیره: با کلیک روش، منو بسته می‌شه -->
+        <label class="overlay" for="sidebar-toggle"></label>
+
+        <!-- صفحه -->
+        <div class="page">
+
+            <!-- نوار بالا -->
+            <header class="topbar">
+                <label class="menu-button" for="sidebar-toggle" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <input class="input search" type="search" placeholder="جستجو در محصولات، سفارش‌ها و مشتریان"
+                    aria-label="جستجو">
+
+                <div class="actions">
+                    <a class="site-link" href="../index.html">مشاهده سایت</a>
+                    <a class="notice" href="#">اعلان‌ها <span class="count">۳</span></a>
+                    <div class="user"><span class="avatar">م</span></div>
+                </div>
+            </header>
+
+            <!-- محتوا -->
+            <main class="content">
+
+                <!-- عنوان صفحه -->
+                <div class="head">
+                  <div>
+                    <h1 class="title">دسته‌بندی کاربران</h1>
+                    <p class="date">مشتریان بر اساس رفتار خریدشون توی گروه‌ها قرار می‌گیرن</p>
+                  </div>
+                </div>
+        
+                <div class="layout">
+        
+                  <!-- ستون راست: کارت گروه‌ها -->
+                  <div class="groups">
+        
+                    <div class="group-card">
+                      <p class="name">مشتریان ویژه</p>
+                      <p class="rule">جمع خرید بیشتر از ۵۰ میلیون تومان</p>
+                      <div class="meta">
+                        <span class="members">۱۴ عضو</span>
+                        <span class="perk">۵٪ تخفیف</span>
+                      </div>
+                    </div>
+        
+                    <div class="group-card">
+                      <p class="name">مشتریان وفادار</p>
+                      <p class="rule">بیش از ۳ سفارش تحویل‌شده</p>
+                      <div class="meta">
+                        <span class="members">۴۶ عضو</span>
+                        <span class="perk">۳٪ تخفیف</span>
+                      </div>
+                    </div>
+        
+                    <div class="group-card">
+                      <p class="name">مشتریان جدید</p>
+                      <p class="rule">عضویت کمتر از ۳۰ روز</p>
+                      <div class="meta">
+                        <span class="members">۴۸ عضو</span>
+                        <span class="perk">بدون تخفیف</span>
+                      </div>
+                    </div>
+        
+                    <div class="group-card">
+                      <p class="name">مشتریان غیرفعال</p>
+                      <p class="rule">بدون خرید در ۹۰ روز گذشته</p>
+                      <div class="meta">
+                        <span class="members">۸۱ عضو</span>
+                        <span class="perk">پیامک یادآوری</span>
+                      </div>
+                    </div>
+        
+                  </div>
+        
+                  <!-- ستون چپ: ساخت گروه جدید -->
+                  <div class="panel">
+                    <h2 class="title">ساخت گروه جدید</h2>
+                    <form action="#">
+        
+                      <div class="field">
+                        <label class="label" for="g-name">نام گروه</label>
+                        <input class="input" id="g-name" type="text" placeholder="مثلاً مشتریان طلایی">
+                      </div>
+        
+                      <div class="field">
+                        <label class="label" for="g-rule">شرط ورود به گروه</label>
+                        <select class="input" id="g-rule">
+                          <option>حداقل مبلغ خرید</option>
+                          <option>حداقل تعداد سفارش</option>
+                          <option>مدت عضویت</option>
+                        </select>
+                      </div>
+        
+                      <div class="field">
+                        <label class="label" for="g-value">مقدار</label>
+                        <input class="input" id="g-value" type="text" placeholder="۳۰,۰۰۰,۰۰۰">
+                      </div>
+        
+                      <div class="field">
+                        <label class="label" for="g-discount">درصد تخفیف گروه</label>
+                        <input class="input" id="g-discount" type="number" placeholder="۵">
+                      </div>
+        
+                      <button class="button full" type="submit">ذخیره گروه</button>
+                    </form>
+                  </div>
+        
+                </div>
+        
+              </main>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

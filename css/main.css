@@ -1,4 +1,22 @@
 @charset "UTF-8";
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
 *,
 *::before,
 *::after {
@@ -249,30 +267,77 @@ textarea {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
   justify-self: end;
-  gap: 16px;
-  font-size: 14px;
+  gap: 4px;
+}
+.header .icons a {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 40px;
+  height: 40px;
+  -webkit-transition: opacity 0.3s;
+  transition: opacity 0.3s;
 }
 .header .icons a:hover {
-  color: #4f6f5a;
+  opacity: 0.6;
+}
+.header .icons img {
+  width: 22px;
+  height: 22px;
+}
+.header .cart-count {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  background: #4f6f5a;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
 }
 @media (max-width: 1024px) {
   .header .container {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
-            justify-content: space-between;
     -webkit-box-align: center;
         -ms-flex-align: center;
             align-items: center;
     height: 64px;
   }
+  .header .logo {
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+  }
   .header .logo img {
     height: 40px;
   }
+  .header .icons {
+    -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+            order: 2;
+    margin-right: auto;
+  }
   .header .toggle {
+    -webkit-box-ordinal-group: 4;
+        -ms-flex-order: 3;
+            order: 3;
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
@@ -321,7 +386,7 @@ textarea {
     top: 100%;
     left: 0;
     right: 0;
-    padding: 8px 16px 24px;
+    padding: 8px 16px 16px;
     background: #ffffff;
     border-bottom: 1px solid #eeeeee;
     -webkit-box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
@@ -361,12 +426,6 @@ textarea {
   }
   .header .drop .link::after {
     display: none;
-  }
-  .header .icons {
-    -ms-flex-wrap: wrap;
-        flex-wrap: wrap;
-    gap: 16px;
-    padding-top: 16px;
   }
 }
 @media (max-width: 480px) {
@@ -646,14 +705,54 @@ textarea {
   -o-object-fit: contain;
      object-fit: contain;
 }
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .showcase .body {
-    grid-template-columns: 1fr;
+    gap: 24px;
   }
-  .showcase .center {
-    -webkit-box-ordinal-group: 0;
-        -ms-flex-order: -1;
-            order: -1;
+  .showcase .side {
+    gap: 32px;
+  }
+  .showcase .item .image {
+    width: 56px;
+    height: 56px;
+  }
+}
+@media (max-width: 768px) {
+  .showcase .head {
+    margin-bottom: 32px;
+  }
+  .showcase .body {
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 16px;
+  }
+  .showcase .side {
+    gap: 24px;
+  }
+  .showcase .item .image {
+    width: 48px;
+    height: 48px;
+  }
+  .showcase .item .name {
+    font-size: 14px;
+  }
+  .showcase .item .text {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .showcase .title {
+    font-size: 20px;
+  }
+  .showcase .body {
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 8px;
+  }
+  .showcase .item .image {
+    width: 40px;
+    height: 40px;
+  }
+  .showcase .item .name {
+    font-size: 12px;
   }
 }
 
@@ -2000,15 +2099,21 @@ textarea {
 }
 .magazine .featured {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 32px;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 16px;
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
   margin-bottom: 48px;
 }
 .magazine .featured .image {
-  height: 360px;
+  height: 350px;
+  background: transparent;
+}
+.magazine .featured .image img {
+  -o-object-fit: contain;
+     object-fit: contain;
+  mix-blend-mode: multiply;
 }
 .magazine .featured:hover .image img {
   -webkit-transform: scale(1.04);

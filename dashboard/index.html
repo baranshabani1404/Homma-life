@@ -1,118 +1,249 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد | هما</title>
 
-    <title>داشبورد | همالایف</title>
+  <!-- فونت وزیرمتن -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <!-- فونت وزیر متن -->
-    <!-- فونت وزیرمتن -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
-
-    <!-- استایل داشبورد -->
-    <link rel="stylesheet" href="../css/dashboard.css">
+  <!-- استایل داشبورد -->
+  <link rel="stylesheet" href="../css/dashboard.css">
 </head>
-
 <body>
-    <div class="shell">
 
-        <!-- چک باکس نامریی : وضعیت باز و بسته بودن -->
-        <input type="checkbox" class="sidebar-input" id="sidebar-toggle">
+  <div class="shell">
 
-        <!-- منوی کناری -->
-        <aside class="sidebar">
-            <a href="index.html" class="logo">
-                <img src="../images/logo-1.png" alt="همالایف">
-            </a>
-            <div class="nav">
+    <!-- چک‌باکس نامرئی: وضعیت باز یا بسته بودن منو -->
+    <input class="sidebar-input" type="checkbox" id="sidebar-toggle">
 
-                <div class="group">
-                    <p class="group-title">منوی اصلی</p>
-                    <a href="index.html" class="link current">نمای کلی</a>
-                    <a href="product.html" class="link">محصولات</a>
-                    <a href="order.html" class="link">سفارش ها</a>
-                    <a href="customer.html" class="link">مشتریان</a>
-                    <a href="reports.html" class="link">گزارش ها</a>
-                </div>
+    <!-- منوی کناری -->
+    <aside class="sidebar">
+      <a class="logo" href="index.html">
+        <img src="../images/logo-1.png" alt="هما لایف">
+      </a>
 
-                <div class="group">
-                    <p class="group-title"> بازاریابی و ارتباط</p>
-                    <a href="coupons.html" class="link current"> کدهای تخفیف</a>
-                    <a href="messages.html" class="link">پیام ها</a>
-                    <a href="reviews.html" class="link"> نظرات</a>
-                </div>
+      <nav class="nav">
 
-                <div class="group">
-                    <p class="group-title"> فروشگاه</p>
-                    <a href="index.html" class="link current"> اطلاعات فروشگاه</a>
-                    <a href="product.html" class="link">تنظیمات</a>
-                    <a href="order.html" class="link"> خروج</a>
-                </div>
-            </div>
-        </aside>
-
-        <!-- پرده ی تیره ، با کلیک روش ،منو بسته میشه -->
-        <label for="sidebar-toggle" class="overlay"></label>
-
-        <!-- صفحه -->
-        <div class="page">
-            <!-- نوار بالا -->
-
-            <header class="topbar">
-                <label for="sidebar-toggle" class="menu-button" aria-label="باز کردن منو">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </label>
-
-                <input type="search" class="input search" placeholder="جست و جو در محصولات ، سفارش ها و مشتریان" aria-label="جستجو">
-                <div class="actions">
-                    <a href="../index.html" class="site-link">مشاهده ی سایت</a>
-                    <a href="#" class="notice">اعلان ها<span class="count">3</span></a>
-                    <div class="user"><span class="avatar">م</span></div>
-                </div>
-            </header>
-            <!--محتوا -->
-            <main class="content">
-                <!-- عنوان صفحه -->
-
-                <div class="head">
-                    <div>
-                        <h1 class="title">نمای کلی</h1>
-                        <p class="data">چهارشنبه 4 آذر 1405</p>
-                    </div>
-                    <a href="product-form.html" class="button">افزودن محصول</a>
-                </div>
-                <!-- چهار کارت آمار -->
-                <div class="stats">
-                    <div class="stat">
-                        <p class="caption">فروش امروز</p>
-                        <p class="value">24,500,000</p>
-                        <p class="change">12% بیشتر از دیروز</p>
-                    </div>
-                    <div class="stat">
-                        <p class="caption"> سفارش های جدید</p>
-                        <p class="value">18</p>
-                        <p class="change">4 سفارش بیشتر از دیروز</p>
-                    </div>
-                    <div class="stat">
-                        <p class="caption">مشتریان جدید</p>
-                        <p class="value">7</p>
-                        <p class="change">2 نفر کمتر از دیروز</p>
-                    </div>
-                    <div class="stat">
-                        <p class="caption">محصولات کم موجودی</p>
-                        <p class="value">5</p>
-                        <p class="change">نیاز به تامین</p>
-                    </div>
-                </div>
-            </main>
+        <div class="group">
+          <p class="group-title">منوی اصلی</p>
+          <a class="link current" href="index.html">نمای کلی</a>
         </div>
-    </div>
-</body>
 
+        <div class="group">
+          <p class="group-title">محصولات</p>
+          <a class="link" href="product-form.html">بارگذاری محصول</a>
+          <a class="link" href="categories.html">دسته‌بندی محصولات</a>
+          <a class="link" href="products.html">لیست محصولات</a>
+        </div>
+
+        <div class="group">
+          <p class="group-title">سفارش‌ها</p>
+          <a class="link" href="statuses.html">وضعیت خرید</a>
+          <a class="link" href="orders.html">لیست سفارش‌ها <span class="count">۱۸</span></a>
+        </div>
+
+        <div class="group">
+          <p class="group-title">کاربران</p>
+          <a class="link" href="groups.html">دسته‌بندی کاربران</a>
+          <a class="link" href="customers.html">مشتریان</a>
+        </div>
+
+      </nav>
+    </aside>
+
+    <!-- پرده‌ی تیره: با کلیک روش، منو بسته می‌شه -->
+    <label class="overlay" for="sidebar-toggle"></label>
+
+    <!-- صفحه -->
+    <div class="page">
+
+      <!-- نوار بالا -->
+      <header class="topbar">
+        <label class="menu-button" for="sidebar-toggle" aria-label="باز کردن منو">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <input class="input search" type="search" placeholder="جستجو در محصولات، سفارش‌ها و مشتریان" aria-label="جستجو">
+
+        <div class="actions">
+          <a class="site-link" href="../index.html">مشاهده سایت</a>
+          <a class="notice" href="#">اعلان‌ها <span class="count">۳</span></a>
+          <div class="user"><span class="avatar">م</span></div>
+        </div>
+      </header>
+
+      <!-- محتوا -->
+      <main class="content">
+
+        <!-- عنوان صفحه -->
+        <div class="head">
+          <div>
+            <h1 class="title">نمای کلی</h1>
+            <p class="date">چهارشنبه ۴ آذر ۱۴۰۵</p>
+          </div>
+          <a class="button" href="product-form.html">افزودن محصول</a>
+        </div>
+
+        <!-- چهار کارت آمار -->
+        <div class="stats">
+          <div class="stat">
+            <p class="caption">فروش امروز</p>
+            <p class="value">۲۴,۵۰۰,۰۰۰ تومان</p>
+            <p class="change">۱۲٪ بیشتر از دیروز</p>
+          </div>
+          <div class="stat">
+            <p class="caption">سفارش‌های جدید</p>
+            <p class="value">۱۸</p>
+            <p class="change">۴ سفارش بیشتر از دیروز</p>
+          </div>
+          <div class="stat">
+            <p class="caption">مشتریان جدید</p>
+            <p class="value">۷</p>
+            <p class="change down">۲ نفر کمتر از دیروز</p>
+          </div>
+          <div class="stat">
+            <p class="caption">محصولات کم‌موجودی</p>
+            <p class="value">۵</p>
+            <p class="change down">نیاز به تأمین</p>
+          </div>
+        </div>
+
+        <!-- ردیف اول: نمودار و پرفروش‌ها -->
+        <div class="row">
+
+          <div class="panel">
+            <h2 class="title">فروش هفته</h2>
+            <div class="chart">
+              <div class="col"><div class="bar-wrap"><div class="bar h40"></div></div><span class="day">شنبه</span></div>
+              <div class="col"><div class="bar-wrap"><div class="bar h60"></div></div><span class="day">یکشنبه</span></div>
+              <div class="col"><div class="bar-wrap"><div class="bar h80"></div></div><span class="day">دوشنبه</span></div>
+              <div class="col"><div class="bar-wrap"><div class="bar h60"></div></div><span class="day">سه‌شنبه</span></div>
+              <div class="col today"><div class="bar-wrap"><div class="bar h100"></div></div><span class="day">چهارشنبه</span></div>
+              <div class="col"><div class="bar-wrap"><div class="bar h80"></div></div><span class="day">پنجشنبه</span></div>
+              <div class="col"><div class="bar-wrap"><div class="bar h40"></div></div><span class="day">جمعه</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2 class="title">پرفروش‌ترین محصولات</h2>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p1.png" alt="ماشین لباسشویی بوش"></div>
+              <div><p class="name">ماشین لباسشویی بوش ۹ کیلویی</p><p class="sub">بوش</p></div>
+              <span class="qty">۱۲ فروش</span>
+            </div>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p3.png" alt="کتری برقی اسمگ"></div>
+              <div><p class="name">کتری برقی اسمگ</p><p class="sub">اسمگ</p></div>
+              <span class="qty">۹ فروش</span>
+            </div>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p2.png" alt="یخچال سامسونگ"></div>
+              <div><p class="name">یخچال فریزر سامسونگ</p><p class="sub">سامسونگ</p></div>
+              <span class="qty">۷ فروش</span>
+            </div>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p7.png" alt="اسپرسوساز فیلیپس"></div>
+              <div><p class="name">اسپرسوساز فیلیپس</p><p class="sub">فیلیپس</p></div>
+              <span class="qty">۶ فروش</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ردیف دوم: آخرین سفارش‌ها و موجودی کم -->
+        <div class="row">
+
+          <div class="panel">
+            <h2 class="title">آخرین سفارش‌ها</h2>
+            <div class="table-wrap">
+              <table>
+                <tr>
+                  <th>شماره</th>
+                  <th>مشتری</th>
+                  <th>تاریخ</th>
+                  <th>مبلغ</th>
+                  <th>وضعیت</th>
+                  <th></th>
+                </tr>
+                <tr>
+                  <td>۱۰۲۴۸</td>
+                  <td>علی رضایی</td>
+                  <td>امروز ۱۰:۲۰</td>
+                  <td>۳۲,۵۰۰,۰۰۰</td>
+                  <td><span class="status wait">جدید</span></td>
+                  <td><a class="view" href="order.html">مشاهده</a></td>
+                </tr>
+                <tr>
+                  <td>۱۰۲۴۷</td>
+                  <td>مریم احمدی</td>
+                  <td>امروز ۰۹:۱۵</td>
+                  <td>۹,۸۰۰,۰۰۰</td>
+                  <td><span class="status process">آماده‌سازی</span></td>
+                  <td><a class="view" href="order.html">مشاهده</a></td>
+                </tr>
+                <tr>
+                  <td>۱۰۲۴۶</td>
+                  <td>رضا کریمی</td>
+                  <td>دیروز</td>
+                  <td>۷۸,۹۰۰,۰۰۰</td>
+                  <td><span class="status process">ارسال شده</span></td>
+                  <td><a class="view" href="order.html">مشاهده</a></td>
+                </tr>
+                <tr>
+                  <td>۱۰۲۴۵</td>
+                  <td>سارا موسوی</td>
+                  <td>دیروز</td>
+                  <td>۱۲,۶۰۰,۰۰۰</td>
+                  <td><span class="status done">تحویل شده</span></td>
+                  <td><a class="view" href="order.html">مشاهده</a></td>
+                </tr>
+                <tr>
+                  <td>۱۰۲۴۴</td>
+                  <td>نیما صالحی</td>
+                  <td>۲ روز پیش</td>
+                  <td>۴۵,۲۰۰,۰۰۰</td>
+                  <td><span class="status cancel">لغو شده</span></td><td><a class="view" href="order.html">مشاهده</a></td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2 class="title">موجودی کم</h2>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p3.png" alt="کتری برقی اسمگ"></div>
+              <p class="name">کتری برقی اسمگ</p>
+              <span class="low">۲ عدد</span>
+            </div>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p4.png" alt="توستر اسمگ"></div>
+              <p class="name">توستر دو شیار اسمگ</p>
+              <span class="low">۳ عدد</span>
+            </div>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p6.png" alt="جاروبرقی سامسونگ"></div>
+              <p class="name">جاروبرقی سامسونگ</p>
+              <span class="low">۴ عدد</span>
+            </div>
+            <div class="item">
+              <div class="thumb"><img src="../images/products/p9.png" alt="ست قابلمه استیل"></div>
+              <p class="name">ست قابلمه استیل ۶ تکه</p>
+              <span class="low">۱ عدد</span>
+            </div>
+          </div>
+
+        </div>
+
+      </main>
+    </div>
+
+  </div>
+
+</body>
 </html>

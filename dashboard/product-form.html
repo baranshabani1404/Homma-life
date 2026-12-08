@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  بارگزاری محصول | هما</title>
+
+    <!-- فونت وزیرمتن -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- استایل داشبورد -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="shell">
+
+        <!-- چک‌باکس نامرئی: وضعیت باز یا بسته بودن منو -->
+        <input class="sidebar-input" type="checkbox" id="sidebar-toggle">
+
+        <!-- منوی کناری -->
+        <aside class="sidebar">
+            <a class="logo" href="index.html">
+                <img src="../images/logo-1.png" alt="هما لایف">
+            </a>
+
+            <nav class="nav">
+
+                <div class="group">
+                    <p class="group-title">منوی اصلی</p>
+                    <a class="link current" href="index.html">نمای کلی</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">محصولات</p>
+                    <a class="link" href="product-form.html">بارگذاری محصول</a>
+                    <a class="link" href="categories.html">دسته‌بندی محصولات</a>
+                    <a class="link" href="products.html">لیست محصولات</a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">سفارش‌ها</p>
+                    <a class="link" href="statuses.html">وضعیت خرید</a>
+                    <a class="link" href="orders.html">لیست سفارش‌ها <span class="count">۱۸</span></a>
+                </div>
+
+                <div class="group">
+                    <p class="group-title">کاربران</p>
+                    <a class="link" href="groups.html">دسته‌بندی کاربران</a>
+                    <a class="link" href="customers.html">مشتریان</a>
+                </div>
+
+            </nav>
+        </aside>
+
+        <!-- پرده‌ی تیره: با کلیک روش، منو بسته می‌شه -->
+        <label class="overlay" for="sidebar-toggle"></label>
+
+        <!-- صفحه -->
+        <div class="page">
+
+            <!-- نوار بالا -->
+            <header class="topbar">
+                <label class="menu-button" for="sidebar-toggle" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <input class="input search" type="search" placeholder="جستجو در محصولات، سفارش‌ها و مشتریان"
+                    aria-label="جستجو">
+
+                <div class="actions">
+                    <a class="site-link" href="../index.html">مشاهده سایت</a>
+                    <a class="notice" href="#">اعلان‌ها <span class="count">۳</span></a>
+                    <div class="user"><span class="avatar">م</span></div>
+                </div>
+            </header>
+
+            <!-- محتوا -->
+            <main class="content">
+
+                <!-- عنوان صفحه -->
+                <div class="head">
+                  <div>
+                    <h1 class="title">افزودن محصول</h1>
+                    <p class="date">اطلاعات محصول جدید رو وارد کن.</p>
+                  </div>
+                  <a class="back-link" href="products.html">بازگشت به لیست</a>
+                </div>
+        
+                <!-- فرم: دو ستون -->
+                <form class="layout" action="#">
+        
+                  <!-- ستون راست: اطلاعات -->
+                  <div class="stack">
+        
+                    <div class="panel">
+                      <h2 class="title">اطلاعات اصلی</h2>
+        
+                      <div class="field">
+                        <label class="label" for="name">نام محصول</label>
+                        <input class="input" id="name" type="text" placeholder="مثلاً ماشین لباسشویی بوش ۹ کیلویی">
+                      </div>
+        
+                      <div class="line">
+                        <div class="field">
+                          <label class="label" for="brand">برند</label>
+                          <select class="input" id="brand">
+                            <option>بوش</option>
+                            <option>سامسونگ</option>
+                            <option>اسمگ</option>
+                            <option>ال‌جی</option>
+                            <option>فیلیپس</option>
+                          </select>
+                        </div>
+                        <div class="field">
+                          <label class="label" for="cat">دسته‌بندی</label>
+                          <select class="input" id="cat">
+                            <option>یخچال و فریزر</option>
+                            <option>ماشین لباسشویی</option>
+                            <option>ماشین ظرفشویی</option>
+                            <option>جاروبرقی</option>
+                            <option>قهوه‌ساز</option>
+                          </select>
+                        </div>
+                      </div>
+        
+                      <div class="field">
+                        <label class="label" for="desc">توضیحات</label>
+                        <textarea class="input area" id="desc" placeholder="توضیحات کامل محصول"></textarea>
+                      </div>
+                    </div>
+        
+                    <div class="panel">
+                      <h2 class="title">قیمت و موجودی</h2>
+        
+                      <div class="line">
+                        <div class="field">
+                          <label class="label" for="price">قیمت (تومان)</label>
+                          <input class="input" id="price" type="text" placeholder="۳۲,۵۰۰,۰۰۰">
+                        </div>
+                        <div class="field">
+                          <label class="label" for="old">قیمت قبل از تخفیف</label>
+                          <input class="input" id="old" type="text" placeholder="۳۶,۱۰۰,۰۰۰">
+                        </div>
+                      </div>
+        
+                      <div class="line">
+                        <div class="field">
+                          <label class="label" for="stock">موجودی</label>
+                          <input class="input" id="stock" type="number" placeholder="۱۴">
+                        </div>
+                        <div class="field">
+                          <label class="label" for="sku">کد محصول</label>
+                          <input class="input" id="sku" type="text" placeholder="BSH-W9">
+                        </div>
+                      </div>
+                    </div>
+        
+                    <div class="panel">
+                      <h2 class="title">مشخصات فنی</h2>
+        
+                      <div class="spec-row">
+                        <input class="input" type="text" placeholder="مثلاً ظرفیت" aria-label="نام مشخصه">
+                        <input class="input" type="text" placeholder="۹ کیلوگرم" aria-label="مقدار">
+                      </div>
+                      <div class="spec-row">
+                        <input class="input" type="text" placeholder="مثلاً دور موتور" aria-label="نام مشخصه">
+                        <input class="input" type="text" placeholder="۱۴۰۰ دور در دقیقه" aria-label="مقدار">
+                      </div>
+        
+                      <a class="add" href="#">+ افزودن مشخصه</a>
+                    </div>
+        
+                  </div>
+        
+                  <!-- ستون چپ: عکس، وضعیت، دکمه‌ها -->
+                  <div class="stack">
+        
+                    <div class="panel">
+                      <h2 class="title">عکس‌ها</h2>
+        
+                      <!-- انتخاب فایل (نامرئی) و جعبه‌ی خط‌چین که به اون وصله -->
+                      <input class="file" type="file" id="photos" multiple>
+                      <label class="upload" for="photos">
+                        <span>عکس‌ها رو اینجا بنداز یا انتخاب کن</span><span class="hint">فرمت png با پس‌زمینه شفاف، حداکثر ۲ مگابایت</span>
+                    </label>
+      
+                    <!-- عکس‌های انتخاب‌شده (نمونه) -->
+                    <div class="pics">
+                      <div class="pic"><img src="../images/products/p1.png" alt="عکس اول"></div>
+                      <div class="pic"><img src="../images/products/p1.png" alt="عکس دوم"></div>
+                      <div class="pic"><img src="../images/products/p1.png" alt="عکس سوم"></div>
+                    </div>
+                  </div>
+      
+                  <div class="panel">
+                    <h2 class="title">وضعیت</h2>
+      
+                    <div class="field">
+                      <label class="label" for="state">وضعیت محصول</label>
+                      <select class="input" id="state">
+                        <option>فعال</option>
+                        <option>پیش‌نویس</option>
+                        <option>ناموجود</option>
+                      </select>
+                    </div>
+      
+                    <!-- کلید روشن و خاموش -->
+                    <label class="toggle">
+                      <input type="checkbox" checked>
+                      <span class="slider"></span>
+                      <span>نمایش در سایت</span>
+                    </label>
+                  </div>
+      
+                  <div class="buttons">
+                    <button class="button" type="submit">ذخیره محصول</button>
+                    <a class="back" href="products.html">انصراف</a>
+                  </div>
+      
+                </div>
+      
+              </form>
+      
+            </main>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

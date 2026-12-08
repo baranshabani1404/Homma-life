@@ -1,0 +1,56 @@
+@use "../base/variables" as *;
+
+// کارت‌های گروه: دو ستون
+.groups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-2;
+  align-content: start;                    // کارت‌ها کش نیان
+}
+
+// هر کارت: خاکستری گرم
+.group-card {
+  padding: $space-3;
+  background: $color-tile;
+  border-radius: 16px;
+}
+
+.group-card .name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+// شرط ورود به گروه
+.group-card .rule {
+  margin: $space-1 0 $space-2;
+  font-size: $font-small;
+  line-height: 1.9;
+  color: $color-muted;
+}
+
+// پایین کارت: تعداد اعضا راست، مزیت چپ
+.group-card .meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: $font-small;
+}
+
+.group-card .members {
+  font-weight: bold;
+}
+
+// مزیت گروه: برچسب سفید
+.group-card .perk {
+  padding: 2px 12px;
+  background: #ffffff;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+// موبایل: کارت‌ها یک ستون
+@media (max-width: $bp-mobile) {
+  .groups {
+    grid-template-columns: 1fr;
+  }
+}

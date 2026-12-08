@@ -7,12 +7,13 @@ $color-line: #eeeeee;             // خط‌های باریک
 $color-accent: #4f6f5a;           // سبز هما، فقط برای چند جای کوچیک
 $color-hover:#3f5c49;
 $color-page:#faf7f0;
-$color-succes-bg:#e3ede6;
-$color-succes:#3f5c49;
-$color-warning-bg:#f7edd9;
-$color-danger-bg:#f6dedb;
-$color-danger:#9c2f27;
-// فونت
+// رنگ وضعیت‌ها (فقط برای داشبورد)
+$color-success-bg: #e3ede6;
+$color-success: #3f5c49;
+$color-warning-bg: #f7edd9;
+$color-warning: #8a5a14;
+$color-danger-bg: #f6dedb;
+$color-danger: #9c2f27;
 $font-main: "Vazirmatn", Tahoma, sans-serif;
 
 // اندازه نوشته‌ها

@@ -7,6 +7,12 @@
 @use "dashboard/shell";
 @use "dashboard/overviwe";
 @use "dashboard/table";
+@use "dashboard/categories";
+@use "dashboard/group";
+@use "dashboard/products";
+@use "dashboard/form";
+
+
 
 // استایل کل صفحه ی داشبورد
 body{
